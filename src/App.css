@@ -1,0 +1,47 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f7f8fa;
+}
+
+.App-header {
+  background: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem 0.75rem;
+}
+
+.App-header h1,
+.App-header h2 {
+  margin-bottom: 0.35rem;
+}
+
+.App-main {
+  flex: 1;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.App-footer {
+  color: #6c757d;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.employee-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.employee-card:hover {
+  transform: translateY(-2px);
+}
+
+.filter-panel {
+  border: 1px solid #e8ebef;
+}
+
+@media (max-width: 575.98px) {
+  .App-header {
+    padding-top: 1rem;
+  }
+}
